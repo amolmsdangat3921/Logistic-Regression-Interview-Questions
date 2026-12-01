@@ -8,6 +8,9 @@ It uses a sigmoid function to model the probability of the output variable, wher
 2. How do you handle class imbalance in logistic regression?
    
 Answer: Class imbalance can be handled by oversampling the minority class, under sampling the majority class, or using class weights.
+In credit risk modelling, class imbalance is common because the number of non-default customers is generally much higher than the number of default customers. I first analyze the target variable distribution and establish a baseline Logistic Regression model. Then I experiment with different techniques, such as class weighting using class_weight='balanced', random oversampling, undersampling and SMOTE. I also adjust the classification threshold based on business requirements to improve the detection of potential defaulters.
+For evaluation, I don't rely only on accuracy. I consider precision, recall, F1-score, ROC-AUC, PR-AUC and the KS statistic.
+Finally, I validate the model on an untouched test dataset and check probability calibration to ensure that the predicted Probability of Default is reliable.
 
 3. What is the purpose of the sigmoid function in logistic regression?
 
