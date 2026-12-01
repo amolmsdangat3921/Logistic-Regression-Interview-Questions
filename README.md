@@ -14,6 +14,7 @@ Answer: Class imbalance can be handled by oversampling the minority class, under
 Answer: The Sigmoid Function is a mathematical function that converts any real-valued input into an output between 0 and 1.
 Its formula is 1 divided by 1 plus e raised to the power of negative z.In Logistic Regression, we first calculate a linear combination of input features. We then apply the Sigmoid Function to convert that linear score into an estimated probability. This makes Logistic Regression suitable for binary classification problems such as loan default prediction, fraud detection and customer churn prediction.
 We can then apply a decision threshold to classify observations into Class 0 or Class 1.
+
 Reason	                  Explanation
 Probability conversion	  Converts unrestricted scores into values between 0 and 1
 Binary classification	   Helps predict Class 0 or Class 1
@@ -29,3 +30,8 @@ Answer: The coefficients represent the change in the log-odds of the output vari
 
 Answer:Odds represent the probability of an event occurring divided by the probability of it not occurring.
 The odds ratio represents the change in odds for a one-unit change in the input feature.
+
+
+
+
+
