@@ -14,11 +14,11 @@ Answer: Class imbalance can be handled by oversampling the minority class, under
 Answer: The Sigmoid Function is a mathematical function that converts any real-valued input into an output between 0 and 1.
 Its formula is 1 divided by 1 plus e raised to the power of negative z.In Logistic Regression, we first calculate a linear combination of input features. We then apply the Sigmoid Function to convert that linear score into an estimated probability. This makes Logistic Regression suitable for binary classification problems such as loan default prediction, fraud detection and customer churn prediction.
 We can then apply a decision threshold to classify observations into Class 0 or Class 1.
-Reason	               Explanation
-Probability conversion	Converts unrestricted scores into values between 0 and 1
-Binary classification	Helps predict Class 0 or Class 1
-Smooth function	      Provides a continuous, differentiable mathematical function
-Interpretability	      Allows model outputs to be interpreted as estimated probabilities, subject to calibration
+Reason	                  Explanation
+Probability conversion	  Converts unrestricted scores into values between 0 and 1
+Binary classification	   Helps predict Class 0 or Class 1
+Smooth function	         Provides a continuous, differentiable mathematical function
+Interpretability	        Allows model outputs to be interpreted as estimated probabilities, subject to calibration
 
 7. How do you interpret the coefficients of a logistic regression model?
    
