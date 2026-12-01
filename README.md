@@ -24,12 +24,12 @@ Binary classification	   Helps predict Class 0 or Class 1
 Smooth function	         Provides a continuous, differentiable mathematical function
 Interpretability	        Allows model outputs to be interpreted as estimated probabilities, subject to calibration
 
-7. How do you interpret the coefficients of a logistic regression model?
+4. How do you interpret the coefficients of a logistic regression model?
    
 Answer: The coefficients represent the change in the log-odds of the output variable for a one-unit change in the input feature.
 
 
-9. What is the concept of odds and odds ratio in logistic regression?
+5. What is the concept of odds and odds ratio in logistic regression?
 
 Answer:Odds represent the probability of an event occurring divided by the probability of it not occurring.
 The odds ratio represents the change in odds for a one-unit change in the input feature.
