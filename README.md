@@ -29,12 +29,16 @@ Interpretability	        Allows model outputs to be interpreted as estimated pro
 Answer: The coefficients represent the change in the log-odds of the output variable for a one-unit change in the input feature.
 
 
+5. What is the difference between Binary, Multinomial and Ordinal Logistic Regression?
+Answer: Logistic Regression can be divided into three major types based on the target variable.
+Binary Logistic Regression is used when the target has two classes, such as loan default and non-default.
+Multinomial Logistic Regression is used when there are more than two classes without any natural ordering, such as personal loan, home loan and vehicle loan. Ordinal Logistic Regression is used when there are more than two classes with a meaningful order, such as low, medium and high credit risk. Binary Logistic Regression generally uses the sigmoid function, Multinomial Logistic Regression uses the softmax function, and Ordinal Logistic Regression commonly uses a cumulative logistic model.
+
+
 5. What is the concept of odds and odds ratio in logistic regression?
 
 Answer:Odds represent the probability of an event occurring divided by the probability of it not occurring.
 The odds ratio represents the change in odds for a one-unit change in the input feature.
-
-
 
 
 
